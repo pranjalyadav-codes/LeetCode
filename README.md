@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0905-sort-array-by-parity](https://github.com/pranjalyadav-codes/LeetCode/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/pranjalyadav-codes/LeetCode/tree/master/0912-sort-an-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/pranjalyadav-codes/LeetCode/tree/master/0918-maximum-sum-circular-subarray) |
+| [0946-validate-stack-sequences](https://github.com/pranjalyadav-codes/LeetCode/tree/master/0946-validate-stack-sequences) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/pranjalyadav-codes/LeetCode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0977-squares-of-a-sorted-array](https://github.com/pranjalyadav-codes/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [0992-subarrays-with-k-different-integers](https://github.com/pranjalyadav-codes/LeetCode/tree/master/0992-subarrays-with-k-different-integers) |
@@ -215,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0415-add-strings](https://github.com/pranjalyadav-codes/LeetCode/tree/master/0415-add-strings) |
 | [0682-baseball-game](https://github.com/pranjalyadav-codes/LeetCode/tree/master/0682-baseball-game) |
+| [0946-validate-stack-sequences](https://github.com/pranjalyadav-codes/LeetCode/tree/master/0946-validate-stack-sequences) |
 | [1929-concatenation-of-array](https://github.com/pranjalyadav-codes/LeetCode/tree/master/1929-concatenation-of-array) |
 | [2390-removing-stars-from-a-string](https://github.com/pranjalyadav-codes/LeetCode/tree/master/2390-removing-stars-from-a-string) |
 ## Greedy
@@ -308,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/pranjalyadav-codes/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/pranjalyadav-codes/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/pranjalyadav-codes/LeetCode/tree/master/0682-baseball-game) |
+| [0946-validate-stack-sequences](https://github.com/pranjalyadav-codes/LeetCode/tree/master/0946-validate-stack-sequences) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/pranjalyadav-codes/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2390-removing-stars-from-a-string](https://github.com/pranjalyadav-codes/LeetCode/tree/master/2390-removing-stars-from-a-string) |
 ## Monotonic Stack
