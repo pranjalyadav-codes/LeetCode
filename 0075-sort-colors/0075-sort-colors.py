@@ -1,5 +1,5 @@
 class Solution:
-    def sortColors(self, nums: List[int]) -> None:
+    def sortColors(self, nums: list[int]) -> None:
         """
         Do not return anything, modify nums in-place instead.
         """
@@ -16,4 +16,3 @@ class Solution:
             else:
                 nums[i], nums[right] = nums[right], nums[i]
                 right -= 1
-                
