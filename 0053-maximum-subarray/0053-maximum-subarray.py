@@ -1,5 +1,5 @@
 class Solution:
-    def maxSubArray(self, nums: List[int]) -> int:
+    def maxSubArray(self, nums: list[int]) -> int:
         current_sum = nums[0]
         max_sum = nums[0]
         
@@ -7,4 +7,4 @@ class Solution:
             current_sum = max(nums[i], current_sum + nums[i])
             max_sum = max(max_sum, current_sum)
 
-        return max_sum
+        return max_sum 
