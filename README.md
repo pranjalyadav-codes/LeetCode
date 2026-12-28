@@ -197,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1512-number-of-good-pairs](https://github.com/pranjalyadav-codes/LeetCode/tree/master/1512-number-of-good-pairs) |
 | [2235-add-two-integers](https://github.com/pranjalyadav-codes/LeetCode/tree/master/2235-add-two-integers) |
 | [2396-strictly-palindromic-number](https://github.com/pranjalyadav-codes/LeetCode/tree/master/2396-strictly-palindromic-number) |
+| [3894-traffic-signal-color](https://github.com/pranjalyadav-codes/LeetCode/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -226,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/pranjalyadav-codes/LeetCode/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2390-removing-stars-from-a-string](https://github.com/pranjalyadav-codes/LeetCode/tree/master/2390-removing-stars-from-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/pranjalyadav-codes/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/pranjalyadav-codes/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -235,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0946-validate-stack-sequences](https://github.com/pranjalyadav-codes/LeetCode/tree/master/0946-validate-stack-sequences) |
 | [1929-concatenation-of-array](https://github.com/pranjalyadav-codes/LeetCode/tree/master/1929-concatenation-of-array) |
 | [2390-removing-stars-from-a-string](https://github.com/pranjalyadav-codes/LeetCode/tree/master/2390-removing-stars-from-a-string) |
+| [3894-traffic-signal-color](https://github.com/pranjalyadav-codes/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
